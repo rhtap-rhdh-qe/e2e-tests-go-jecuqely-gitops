@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/rhtap_qe/e2e-tests-go-jecuqely:4947dc9b2fa21a00e1a9a18b082a61e87a164aa5
+        - image: quay.io/rhtap_qe/e2e-tests-go-jecuqely:047bdddd727214038ed6428b2cb9acbb020eba9d
           name: container-image
